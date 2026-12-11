@@ -21,9 +21,14 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 8								
 9								
 10								
+circuit daigram:
+<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/c588e087-a9a5-48fa-a59b-e92a026e249d" />
+<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/6d26d7e6-6f85-4a7c-bf6e-f66dbe689539" />
 
 
 Simulation Results :
+<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/cba59797-a818-43a1-b449-c18506058516" />
+<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/96bb9e7c-c7e7-4c58-a528-234793eac446" />
 
 
 
