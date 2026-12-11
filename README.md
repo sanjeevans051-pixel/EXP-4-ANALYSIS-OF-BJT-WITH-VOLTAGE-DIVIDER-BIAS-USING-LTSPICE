@@ -22,13 +22,14 @@ S. No.	VCC (V)	VB (V)	VE (V)	VC (V)	VBE (V)	VCE (V)	IB (µA)	IC (mA)
 9								
 10								
 circuit daigram:
-<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/c588e087-a9a5-48fa-a59b-e92a026e249d" />
-<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/6d26d7e6-6f85-4a7c-bf6e-f66dbe689539" />
+<img width="1920" height="997" alt="Screenshot 2026-11-29 144106" src="https://github.com/user-attachments/assets/ae715077-e99f-436a-b89d-f991362fd611" />
+<img width="1920" height="1011" alt="Screenshot 2026-11-29 143039" src="https://github.com/user-attachments/assets/c51bf58d-94d7-4d5d-8d64-5136a4c8c64f" />
+
 
 
 Simulation Results :
-<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/cba59797-a818-43a1-b449-c18506058516" />
-<img width="1920" height="1021" alt="Screenshot 2026-11-29 143054" src="https://github.com/user-attachments/assets/96bb9e7c-c7e7-4c58-a528-234793eac446" />
+<img width="1750" height="352" alt="image" src="https://github.com/user-attachments/assets/72047bbd-3368-4439-aa9b-6208f23673a8" />
+<img width="512" height="343" alt="image" src="https://github.com/user-attachments/assets/03e4d641-ab63-46a8-96e8-c3cf34d3f1a8" />
 
 
 
