@@ -29,7 +29,6 @@ circuit daigram:
 
 Simulation Results :
 <img width="1750" height="352" alt="image" src="https://github.com/user-attachments/assets/72047bbd-3368-4439-aa9b-6208f23673a8" />
-<img width="512" height="343" alt="image" src="https://github.com/user-attachments/assets/03e4d641-ab63-46a8-96e8-c3cf34d3f1a8" />
 
 
 
